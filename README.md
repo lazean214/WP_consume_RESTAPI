@@ -36,10 +36,7 @@ $json = json_decode($result);
 return $json;
 ```
 Feel free to modify the code as you seem fit.
- 
- 
 
+## Links
 
-
-
-
+- Repository: https://github.com/lazean214/WP_consume_RESTAPI
